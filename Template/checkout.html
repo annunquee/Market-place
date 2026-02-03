@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisians & Craft| Checkout</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.cart.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <div id="header"></div>
+        <main>
+            <h1>Checkout Page</h1>
+            <h2>Cart</h2>
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Subtotal</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="cart-items">
+                    <tr>
+                        <td>Peal Earing</td>
+                        <td><input-type="number" min="1" value="1"></td>
+                        <td>€1800</td>
+                        <td>€3600</td>
+                        <td><button class="remove-btn">Remove</button></td>
+                    </tr>
+                    <tr>
+                        <td>Kitchen Towel</td>
+                        <td><input-type="number" min="1" value="2"></td>
+                        <td>€45.00</td>
+                        <td>€90.00</td>
+                        <td><button class="remove-btn">Remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="cart-total">
+                <h3>Total:<span id="total-amt">€112.00</span></h3>
+                <button class="btn" id="clear-cart">Clear Cart</button>
+                <button class="btn" id="process-cart">Place Order</button>
+            </div>
+            
+            </div>
+        </main>
+        <div id="footer"></div>
+ </div>
+ <script src="js/script.js"></script>
+</body>
+</html>
